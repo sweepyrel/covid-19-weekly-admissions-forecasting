@@ -36,7 +36,7 @@ gain = (1 - best["MAE"] / base_mae) * 100
 c1, c2, c3 = st.columns(3)
 c1.metric("Best model (lowest MAE)", best["model"])
 c2.metric("MAE", f"{best['MAE']:,.0f}")
-c3.metric("vs persistence baseline", f"{gain:.1f}% lower MAE")
+c3.metric("MAE vs persistence baseline", f"-{gain:.1f}%")
 
 tab1, tab2, tab3 = st.tabs(["📈 Backtest", "🔮 Latest forecast", "📊 Model comparison"])
 
