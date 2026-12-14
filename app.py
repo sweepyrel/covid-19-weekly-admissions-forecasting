@@ -13,10 +13,10 @@ MODEL_COLS = {
 
 @st.cache_data
 def load():
-    hist = pd.read_csv("data/covid_national.csv", parse_dates=["date"])
-    bt = pd.read_csv("results/backtest.csv", parse_dates=["date"])
-    metrics = pd.read_csv("results/metrics.csv")
-    latest = pd.read_csv("results/latest_forecast.csv", parse_dates=["target_date"])
+    hist = pd.read_csv("covid_national.csv", parse_dates=["date"])
+    bt = pd.read_csv("backtest.csv", parse_dates=["date"])
+    metrics = pd.read_csv("metrics.csv")
+    latest = pd.read_csv("latest_forecast.csv", parse_dates=["target_date"])
     return hist, bt, metrics, latest
 
 
