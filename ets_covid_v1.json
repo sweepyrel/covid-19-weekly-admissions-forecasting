@@ -1,0 +1,9 @@
+{
+  "versi": "v1",
+  "tanggal_latih": "2026-12-14",
+  "model": "ETS teredam (trend add, damped)",
+  "data_hingga": "2024-04-27",
+  "horizon_minggu": 4,
+  "MAE_uji": 5465.512969689334,
+  "MAPE_uji": 26.530321730801376
+}
